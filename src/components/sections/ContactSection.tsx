@@ -10,11 +10,9 @@ export function ContactSection() {
     >
       <div className="family-shell">
         <div className="contact-intro">
-          <p className="eyebrow">People inside the loop</p>
           <h2 id="contact-title">
             Let’s <em>talk.</em>
           </h2>
-          <p>Product questions, editorial ideas or partnerships.</p>
         </div>
         <div className="contact-people">
           {contacts.map((person) => (
