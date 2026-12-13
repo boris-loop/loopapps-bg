@@ -4,7 +4,7 @@ export function HeroSection() {
       <div className="hero-copy">
         <p className="eyebrow">Loop Applications · Sofia, Bulgaria</p>
         <h1 id="hero-title">
-          We build products for work that depends on <em>evidence.</em>
+          Turn your ideas into <em>applications</em>
         </h1>
       </div>
     </section>
