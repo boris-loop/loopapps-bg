@@ -24,7 +24,7 @@ export function ContactSection() {
           <div className="contact-follow">
             <p>Follow our work</p>
             <a href="https://www.linkedin.com/company/loopapplications/">
-              linkedin.com/<wbr />company/<wbr />loopapplications
+              linkedin.com/company/loopapplications
             </a>
           </div>
         </div>
