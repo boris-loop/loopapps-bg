@@ -11,7 +11,7 @@ export function ContactSection() {
       <div className="family-shell">
         <div className="contact-intro">
           <h2 id="contact-title">
-            Let’s <em>talk.</em>
+            People inside the <em>loop</em>
           </h2>
         </div>
         <div className="contact-people">
