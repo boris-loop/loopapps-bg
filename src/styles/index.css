@@ -521,9 +521,11 @@ body {
   font-size: 0.875rem;
 }
 .contact-follow a {
-  min-height: 3rem;
-  padding-inline: 1rem;
-  font-size: 1rem;
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  color: #ffaaa5;
+  text-decoration: underline;
 }
 .family-footer {
   padding-block: 1.75rem;

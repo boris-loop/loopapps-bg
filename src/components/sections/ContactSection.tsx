@@ -1,5 +1,4 @@
 import { contacts } from "../../data/site";
-import { LinkedInLink } from "../common/LinkedInLink";
 
 export function ContactSection() {
   return (
@@ -24,7 +23,9 @@ export function ContactSection() {
           ))}
           <div className="contact-follow">
             <p>Follow our work</p>
-            <LinkedInLink href="https://www.linkedin.com/company/loopapplications/" />
+            <a href="https://www.linkedin.com/company/loopapplications/">
+              linkedin.com/<wbr />company/<wbr />loopapplications
+            </a>
           </div>
         </div>
       </div>
