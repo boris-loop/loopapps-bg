@@ -483,16 +483,20 @@ body {
   color: #c7c7ba;
 }
 .contact-people {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) max-content;
+  display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
   align-content: center;
+}
+.contact-people > div {
+  flex: 1 0 max-content;
 }
 .contact-person {
   border-top: 1px solid #f5f2e94d;
   padding-top: 1rem;
 }
 .contact-person p {
+  white-space: nowrap;
   color: #c7c7ba;
   font-size: 0.875rem;
   min-height: 2.75rem;
@@ -656,11 +660,10 @@ h3[tabindex]:focus-visible {
     font-size: clamp(2.5rem, 9vw, 3.5rem);
   }
   .contact-people {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
   }
-  .contact-follow {
-    grid-column: 1 / -1;
+  .contact-people > .contact-follow {
+    flex-basis: 100%;
   }
   .contact-person a {
     font-size: 1rem;
@@ -669,7 +672,7 @@ h3[tabindex]:focus-visible {
 }
 @media (max-width: 360px) {
   .contact-people {
-    grid-template-columns: 1fr;
+    flex-direction: column;
   }
   .contact-person p {
     min-height: 0;
