@@ -300,7 +300,7 @@ body {
 }
 .family-card:target {
   outline: 3px solid var(--color-red);
-  outline-offset: 3px;
+  outline-offset: 0;
 }
 .brand-stage {
   position: relative;
