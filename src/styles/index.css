@@ -292,8 +292,10 @@ body {
   display: flex;
   flex-direction: column;
   min-width: 0;
+  overflow: clip;
   background: #fffdf7;
   border: 1px solid #26251f26;
+  border-radius: 1rem;
   scroll-margin-top: 2rem;
 }
 .family-card:target {
