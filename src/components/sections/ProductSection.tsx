@@ -62,7 +62,9 @@ export function ProductSection() {
           <article
             className={`family-card ${product.tone}`}
             key={product.id}
-            aria-labelledby={product.id}
+            id={product.id}
+            tabIndex={-1}
+            aria-labelledby={`${product.id}-heading`}
           >
             <div className="brand-stage" aria-hidden="true">
               <div className="brand-identity">
@@ -115,9 +117,7 @@ export function ProductSection() {
             </div>
             <div className="family-card-copy">
               <p className="product-category">{product.category}</p>
-              <h3 id={product.id} tabIndex={-1}>
-                {product.name}
-              </h3>
+              <h3 id={`${product.id}-heading`}>{product.name}</h3>
               <p className="product-pitch">{product.heading}</p>
               <p className="product-description">{product.description}</p>
               <div className="product-links">

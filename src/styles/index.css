@@ -294,6 +294,11 @@ body {
   min-width: 0;
   background: #fffdf7;
   border: 1px solid #26251f26;
+  scroll-margin-top: 2rem;
+}
+.family-card:target {
+  outline: 3px solid var(--color-red);
+  outline-offset: 3px;
 }
 .brand-stage {
   position: relative;
@@ -429,7 +434,6 @@ body {
   font: 450 2.4rem/1.1 var(--font-serif);
   letter-spacing: -0.035em;
   margin: 0 0 1rem;
-  scroll-margin-top: 2rem;
 }
 .product-pitch {
   font-size: 1.125rem;
