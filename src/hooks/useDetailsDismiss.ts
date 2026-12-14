@@ -1,4 +1,14 @@
-import { useRef, type FocusEvent, type KeyboardEvent } from "react";
+import {
+  useRef,
+  type FocusEvent,
+  type KeyboardEvent,
+  type MouseEvent,
+} from "react";
+
+// Safari can blur the summary and close the menu before a tapped link receives its click.
+export function keepMenuOpenUntilClick(event: MouseEvent<HTMLAnchorElement>) {
+  if (event.button === 0) event.preventDefault();
+}
 
 // Keep <details> native while sharing dismissal and keyboard focus behaviour.
 export function useDetailsDismiss() {

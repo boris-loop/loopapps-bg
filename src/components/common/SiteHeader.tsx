@@ -1,4 +1,7 @@
-import { useDetailsDismiss } from "../../hooks/useDetailsDismiss";
+import {
+  keepMenuOpenUntilClick,
+  useDetailsDismiss,
+} from "../../hooks/useDetailsDismiss";
 import type { NavItem } from "../../types/site";
 import { NavDisclosure } from "./NavDisclosure";
 
@@ -68,6 +71,7 @@ export function SiteHeader({ navigation, homeHref = "#top" }: SiteHeaderProps) {
                   }
                   href={item.href}
                   key={item.href}
+                  onMouseDown={keepMenuOpenUntilClick}
                   onClick={close}
                 >
                   {item.label}
