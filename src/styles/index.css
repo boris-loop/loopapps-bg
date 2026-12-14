@@ -235,7 +235,8 @@ body {
   background: var(--color-red-dark);
 }
 .nav-contact:after,
-.text-link:after {
+.text-link:after,
+.social-link:after {
   content: "";
   width: 1em;
   height: 1em;
@@ -496,14 +497,11 @@ body {
   background: #f7f8fa;
   padding-block: clamp(3rem, 6vw, 6rem);
 }
-.family-contact .family-shell {
+.family-contact .family-shell,
+.family-social {
   display: grid;
   grid-template-columns: 2fr 3fr;
   gap: 2rem 3rem;
-}
-.contact-people {
-  grid-area: 1 / 2 / 3 / 3;
-  align-self: center;
 }
 .family-contact h2 {
   font-size: clamp(2.6rem, 4vw, 4rem);
@@ -511,30 +509,7 @@ body {
   letter-spacing: -0.06em;
   font-weight: 550;
   max-width: 10ch;
-  align-self: end;
-}
-.contact-follow,
-.contact-person a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-size: 0.94rem;
-  font-weight: 550;
-  min-height: 2.75rem;
-  overflow-wrap: anywhere;
-}
-.contact-follow {
-  place-self: start;
-}
-.contact-follow svg {
-  flex-shrink: 0;
-  color: #0a66c2;
-}
-.contact-url {
-  display: block;
-  color: #535862;
-  font-size: 0.85rem;
-  font-weight: 400;
+  align-self: center;
 }
 .contact-person {
   display: flex;
@@ -553,10 +528,18 @@ body {
   letter-spacing: -0.045em;
 }
 .contact-person p {
+  overflow-wrap: anywhere;
   color: #535862;
   font-size: 0.94rem;
 }
 .contact-person a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.94rem;
+  font-weight: 550;
+  min-height: 2.75rem;
+  overflow-wrap: anywhere;
   background: white;
   padding: 0.7rem 1.15rem;
   border: 1px solid #d9dce2;
@@ -570,8 +553,42 @@ body {
   background: var(--family-ink);
   color: white;
 }
-.contact-follow:hover .contact-url {
-  text-decoration: underline;
+.family-social {
+  padding-block: clamp(2.5rem, 4vw, 4rem);
+  align-items: center;
+  border-bottom: 1px solid #e1e3e7;
+}
+.family-social h2 {
+  font-size: clamp(1.7rem, 2.4vw, 2.3rem);
+  font-weight: 550;
+  letter-spacing: -0.045em;
+}
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 0.5rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+.social-link svg {
+  color: #0a66c2;
+  flex-shrink: 0;
+}
+.social-link:after {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 1.4rem;
+}
+.social-link:hover {
+  color: #0a66c2;
+}
+.social-url {
+  display: block;
+  color: #535862;
+  font-size: 0.94rem;
+  font-weight: 400;
 }
 .family-footer {
   padding-block: 1.6rem;
@@ -592,16 +609,13 @@ summary:focus-visible {
   }
 }
 @media (max-width: 1050px) {
-  .family-contact .family-shell {
+  .family-contact .family-shell,
+  .family-social {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
   .family-contact h2 {
     max-width: none;
-  }
-  .contact-people {
-    grid-area: auto;
-    border-bottom: 1px solid #d9dce2;
   }
 }
 @media (max-width: 640px) {
@@ -677,6 +691,12 @@ summary:focus-visible {
   .family-products,
   .family-contact {
     padding-bottom: 3rem;
+  }
+  .social-link {
+    gap: 0.625rem;
+  }
+  .social-url {
+    font-size: 0.85rem;
   }
   .contact-person {
     flex-direction: column;
