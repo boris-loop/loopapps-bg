@@ -4,8 +4,12 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react-swc";
 import { defineConfig } from "vite";
 
+const localServer = { host: "localhost", port: 5321, strictPort: true };
+
 export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), tailwindcss()],
+  server: localServer,
+  preview: localServer,
   build: isSsrBuild
     ? {
         copyPublicDir: false,

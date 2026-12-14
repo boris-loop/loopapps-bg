@@ -21,7 +21,11 @@ npm install
 npm run dev
 ```
 
-Vite prints the local URL. To type-check and create the production output:
+Open [localhost:5321](http://localhost:5321). Development and preview share this
+address. Stop one with Ctrl+C before starting the other. If the port is busy,
+Vite exits without opening another port.
+
+To type-check and create the production output:
 
 ```bash
 npm run check
