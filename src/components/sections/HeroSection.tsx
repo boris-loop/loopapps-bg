@@ -7,30 +7,22 @@ export function HeroSection() {
       </h1>
       <svg
         className="hero-loop"
-        viewBox="-320 -232 640 464"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
+        viewBox="123 54 272 117"
+        fill="currentColor"
         aria-hidden="true"
       >
-        <g transform="rotate(-16)">
-          {Array.from({ length: 34 }, (_, index) => {
-            // Stagger the crossing and vary the radii to twist the ribbon.
-            const t = index / 33;
-            const x = 300 - 85 * t;
-            const y = 158 - 68 * t;
-            const z = 42 - 84 * t;
-            return (
-              <path
-                key={index}
-                d={`M ${-x} 0 C ${-x} ${-y * 1.55} -100 ${z - 132} 0 ${z}
-            C 100 ${z + 132} ${x} ${y * 1.55} ${x} 0
-            C ${x} ${-y * 1.55} 100 ${-z - 132} 0 ${-z}
-            C -100 ${132 - z} ${-x} ${y * 1.55} ${-x} 0Z`}
-              />
-            );
-          })}
-        </g>
+        <path
+          d="M255 104 C231 77 212 55 181 55
+          A57.5 57.5 0 0 0 181 170
+          C248 170 280 66 337 66
+          A47 47 0 0 1 337 160
+          C314 160 296 141 267 122
+          C291 150 309 170 337 170
+          A57 57 0 0 0 337 56
+          C274 56 239 160 181 160
+          A47.5 47.5 0 0 1 181 65
+          C205 65 225 85 255 104 Z"
+        />
       </svg>
     </section>
   );
