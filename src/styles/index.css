@@ -254,9 +254,7 @@ body {
   );
 }
 .company-hero {
-  display: grid;
-  grid-template-columns: 55% 45%;
-  align-items: center;
+  text-align: center;
   padding-block: clamp(4rem, 8vw, 8rem);
 }
 .company-hero h1 {
@@ -272,11 +270,6 @@ body {
   font-weight: 440;
   letter-spacing: -0.055em;
   color: var(--family-red);
-}
-.hero-loop {
-  width: 94%;
-  justify-self: end;
-  color: var(--color-red);
 }
 .family-products {
   padding-bottom: 6rem;
@@ -495,7 +488,7 @@ body {
 
 .family-contact {
   background: #f7f8fa;
-  padding-block: clamp(3rem, 6vw, 6rem);
+  padding-block: clamp(1.5rem, 3vw, 3rem);
 }
 .family-contact .family-shell,
 .family-social {
@@ -675,22 +668,15 @@ summary:focus-visible {
   }
 
   .company-hero {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
     padding-block: 3rem;
   }
   .company-hero h1 {
     font-size: 12vw;
   }
-  .hero-loop {
-    width: min(80%, 20rem);
-    margin: auto;
-  }
   .family-grid {
     grid-template-columns: 1fr;
   }
-  .family-products,
-  .family-contact {
+  .family-products {
     padding-bottom: 3rem;
   }
   .social-link {
