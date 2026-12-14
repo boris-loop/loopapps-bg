@@ -676,7 +676,7 @@ h3[tabindex]:focus-visible {
 }
 @media (max-width: 360px) {
   .contact-people {
-    flex-direction: column;
+    flex-flow: column nowrap;
   }
   .contact-person p {
     min-height: 0;
