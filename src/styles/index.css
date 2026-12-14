@@ -613,6 +613,10 @@ h3[tabindex]:focus-visible {
     box-shadow: 0 1rem 2rem #24251f20;
     padding: 0.75rem;
   }
+  /* Discard the expanded product list's cached height when WebKit closes both menus. */
+  .family-mobile-nav:not([open]) > nav {
+    display: none;
+  }
   .family-mobile-nav > nav > a {
     display: flex;
     align-items: center;
