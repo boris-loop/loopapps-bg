@@ -604,6 +604,9 @@ summary:focus-visible {
   .family-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+/* Reserve two lines when the longer product category wraps beside another card. */
+@media (680px <= width <= 1190px), (max-width: 640px) {
   .product-category {
     min-height: auto;
   }
@@ -620,7 +623,7 @@ summary:focus-visible {
 }
 @media (max-width: 640px) {
   .family-shell {
-    width: calc(100% - 2rem);
+    width: 90%;
   }
   .header-inner {
     min-height: 5rem;
@@ -653,7 +656,8 @@ summary:focus-visible {
     position: absolute;
     top: calc(100% + 0.5rem);
     right: 0;
-    width: min(18rem, calc(100vw - 2rem));
+    width: min(18rem, 90vw);
+    border-radius: 1rem;
     border: 1px solid #26251f4d;
     background: #fff;
     box-shadow: 0 1rem 2rem #24251f20;
@@ -670,9 +674,6 @@ summary:focus-visible {
     padding-inline: 0.75rem;
   }
 
-  .family-shell {
-    width: 90%;
-  }
   .company-hero {
     grid-template-columns: 1fr;
     gap: 2.5rem;
@@ -702,7 +703,15 @@ summary:focus-visible {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+/* Keep the contact action visible when the product list opens in landscape. */
+@media (380px <= width <= 640px) and (max-height: 380px) {
   .family-mobile-nav > nav {
-    border-radius: 1rem;
+    width: min(23rem, 90vw);
+  }
+  .family-mobile-nav details[open] > ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-left: 0;
   }
 }
