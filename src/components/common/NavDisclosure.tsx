@@ -44,6 +44,10 @@ export function NavDisclosure({
             <a
               className="flex min-h-11 items-center rounded-md px-3 no-underline hover:bg-control-hover hover:text-red-dark"
               href={child.href}
+              // Keep the disclosure focused until Safari dispatches the link click.
+              onMouseDown={(event) => {
+                if (event.button === 0) event.preventDefault();
+              }}
               onClick={() => {
                 const target = child.href.startsWith("#")
                   ? document.getElementById(child.href.slice(1))
