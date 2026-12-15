@@ -28,9 +28,13 @@ export const innerPageNavigation: NavItem[] = [
 export const contacts: ContactPerson[] = [
   {
     name: "Boris",
-    focus: "Product, access and partnerships",
+    focus: "Products and partnerships",
     email: "boris@loopapps.bg",
   },
-  { name: "Khaleel", focus: "Editorial", email: "khaleel@fieldbrief.news" },
-  { name: "Raya", focus: "CopyProof inquiries", email: "raya@copyproof.io" },
+  {
+    name: "Khaleel",
+    focus: "Product · Field Brief",
+    email: "khaleel@fieldbrief.news",
+  },
+  { name: "Raya", focus: "Product · CopyProof", email: "raya@copyproof.io" },
 ];
