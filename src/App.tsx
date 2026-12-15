@@ -5,7 +5,7 @@ import { HeroSection } from "./components/sections/HeroSection";
 import { ProductSection } from "./components/sections/ProductSection";
 import { SocialSection } from "./components/sections/SocialSection";
 import { mainNavigation } from "./data/site";
-import { scrollToInitialHash } from "./scrollToInitialHash";
+import { scrollToInitialHash } from "./fragments";
 
 export default function App() {
   return (

@@ -1,3 +1,8 @@
+import {
+  toggleProduct,
+  useProductSelection,
+} from "../../hooks/useProductSelection";
+
 const products = [
   {
     id: "field-brief",
@@ -46,6 +51,8 @@ const products = [
 ];
 
 export function ProductSection() {
+  const selectedId = useProductSelection();
+
   return (
     <section
       className="family-products family-shell"
@@ -117,7 +124,31 @@ export function ProductSection() {
             </div>
             <div className="family-card-copy">
               <p className="product-category">{product.category}</p>
-              <h3 id={`${product.id}-heading`}>{product.name}</h3>
+              <h3 id={`${product.id}-heading`}>
+                <button
+                  type="button"
+                  className="product-toggle"
+                  aria-pressed={selectedId === product.id}
+                  onClick={() => toggleProduct(product.id)}
+                >
+                  {product.name}
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="m5 10 3.5 3.5L15 7"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </button>
+              </h3>
               <p className="product-pitch">{product.heading}</p>
               <p className="product-description">{product.description}</p>
               <div className="product-links">

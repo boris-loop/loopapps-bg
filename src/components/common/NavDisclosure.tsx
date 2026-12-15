@@ -2,6 +2,10 @@ import {
   keepMenuOpenUntilClick,
   useDetailsDismiss,
 } from "../../hooks/useDetailsDismiss";
+import {
+  toggleProduct,
+  useProductSelection,
+} from "../../hooks/useProductSelection";
 import type { NavItem } from "../../types/site";
 
 interface NavDisclosureProps {
@@ -15,6 +19,7 @@ export function NavDisclosure({
   mobile,
   onNavigate,
 }: NavDisclosureProps) {
+  const selectedId = useProductSelection();
   const { detailsRef, summaryRef, close, onBlur, onKeyDown } =
     useDetailsDismiss();
 
@@ -47,13 +52,29 @@ export function NavDisclosure({
             <a
               className="flex min-h-11 items-center rounded-md px-3 no-underline hover:bg-control-hover hover:text-red-dark"
               href={child.href}
+              aria-current={
+                child.href === `#${selectedId}` ? "location" : undefined
+              }
               onMouseDown={keepMenuOpenUntilClick}
-              onClick={() => {
+              onClick={(event) => {
+                if (
+                  event.ctrlKey ||
+                  event.metaKey ||
+                  event.shiftKey ||
+                  event.altKey
+                ) {
+                  return;
+                }
                 const target = child.href.startsWith("#")
                   ? document.getElementById(child.href.slice(1))
                   : null;
                 close();
                 onNavigate?.();
+                if (target?.id === selectedId) {
+                  event.preventDefault();
+                  toggleProduct(selectedId);
+                  return;
+                }
                 target?.focus({ preventScroll: true });
               }}
             >

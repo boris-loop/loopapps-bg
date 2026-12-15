@@ -31,5 +31,6 @@ export const contacts: ContactPerson[] = [
     focus: "Product, access and partnerships",
     email: "boris@loopapps.bg",
   },
-  { name: "Khaleel", focus: "Editorial", email: "khaleel@loopapps.bg" },
+  { name: "Khaleel", focus: "Editorial", email: "khaleel@fieldbrief.news" },
+  { name: "Raya", focus: "CopyProof inquiries", email: "raya@copyproof.io" },
 ];

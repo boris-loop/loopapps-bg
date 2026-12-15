@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { scrollToInitialHash } from "../src/scrollToInitialHash.ts";
+import { scrollToInitialHash } from "../src/fragments.ts";
 
 function createPage(hash, targetExists = true) {
   const frames = new Map();
