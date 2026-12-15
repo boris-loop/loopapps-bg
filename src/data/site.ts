@@ -33,8 +33,8 @@ export const contacts: ContactPerson[] = [
   },
   {
     name: "Khaleel",
-    focus: "Product · Field Brief",
+    focus: "FieldBrief",
     email: "khaleel@fieldbrief.news",
   },
-  { name: "Raya", focus: "Product · CopyProof", email: "raya@copyproof.io" },
+  { name: "Raya", focus: "CopyProof", email: "raya@copyproof.io" },
 ];
